@@ -1,0 +1,84 @@
+body{
+margin:0;
+font-family:Arial;
+background:#0f0f0f;
+color:white;
+}
+
+header{
+background-image:url("https://www.minecraft.net/content/dam/minecraft/backgrounds/bg-wool-dark.png");
+background-size:cover;
+text-align:center;
+padding:70px 20px;
+}
+
+header h1{
+font-size:75px;
+margin:0;
+color:#6cff6c;
+}
+
+header p{
+font-size:18px;
+margin-top:10px;
+}
+
+.menu{
+margin-top:25px;
+}
+
+.menu button{
+background:#4caf50;
+border:none;
+padding:12px 20px;
+margin:5px;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+.menu button:hover{
+background:#66bb6a;
+}
+
+.main{
+padding:50px;
+}
+
+.info-box{
+background:#1b1b1b;
+border:2px solid #4caf50;
+padding:30px;
+text-align:center;
+margin-bottom:40px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+margin-bottom:40px;
+}
+
+.card{
+background:#1c1c1c;
+padding:25px;
+border:1px solid #444;
+text-align:center;
+}
+
+.card:hover{
+border:1px solid #4caf50;
+}
+
+.title{
+text-align:center;
+margin-bottom:20px;
+}
+
+footer{
+background:#111;
+text-align:center;
+padding:20px;
+margin-top:50px;
+}
